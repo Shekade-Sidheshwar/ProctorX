@@ -1,0 +1,34 @@
+# Build outputs
+target/
+client/dist/
+
+# Dependencies and local Maven cache
+client/node_modules/
+.m2repo/
+.m2/
+tools/apache-maven-*/
+
+# Runtime files
+*.log
+*.err.log
+hs_err_pid*.log
+replay_pid*.log
+certificates/*.pdf
+
+# Local environment/config
+.env
+client/.env
+*.local
+
+# IDE/editor local files
+.vscode/
+.settings/
+.agents/
+.classpath
+.project
+client/.project
+*.class
+
+# OS files
+Thumbs.db
+.DS_Store

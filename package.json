@@ -1,0 +1,19 @@
+{
+  "name": "proctorx-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ProctorX Eclipse-friendly Java Maven backend and React Vite frontend workspace.",
+  "scripts": {
+    "start": "powershell -ExecutionPolicy Bypass -File scripts/start-dev.ps1",
+    "start:backend": "powershell -ExecutionPolicy Bypass -File start-backend.ps1",
+    "start:frontend": "powershell -ExecutionPolicy Bypass -File start-frontend.ps1",
+    "build": "npm run build:backend && npm run build:frontend",
+    "build:backend": "powershell -ExecutionPolicy Bypass -File scripts/build-backend.ps1",
+    "build:frontend": "npm --prefix client run build"
+  },
+  "engines": {
+    "node": ">=18",
+    "npm": ">=10",
+    "java": ">=17"
+  }
+}

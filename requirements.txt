@@ -1,0 +1,14 @@
+# ProctorX - Secure Online Examination System
+# Project requirements
+
+Node.js >= 18
+npm >= 10
+Java JDK 17+
+Maven 3.9+
+MySQL 8+
+Apache Tomcat 9 or 10
+
+# Optional tools
+Git
+VS Code or IDE of choice
+Chrome/Edge browser
